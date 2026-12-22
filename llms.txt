@@ -14,7 +14,6 @@
 - Lawn care service
 
 ## Guides
-- [Landscaping Company in Augusta](https://local-business-guides.github.io/willow-creek-outdoor-management-harlem/landscaping-company-augusta/): If you're looking for a landscaping company in Augusta, choose one that can explain what your property needs and what its proposal includes.
 - [Landscaping Companies Near Me in Augusta](https://local-business-guides.github.io/willow-creek-outdoor-management-harlem/landscaping-companies-near-me-augusta/): If you're searching for "landscaping companies near me in augusta," start with providers who can explain the work, look over the property, and give you a clea
 - [Landscaping Company Grovetown GA](https://local-business-guides.github.io/willow-creek-outdoor-management-harlem/landscaping-company-grovetown-ga/): If you are searching for a landscaping company in Grovetown, GA, look for a provider who can assess your yard and spell out the work before it begins.
 - [Landscaping Company Evans GA](https://local-business-guides.github.io/willow-creek-outdoor-management-harlem/landscaping-company-evans-ga/): If you're asking, "landscaping company evans ga," start by matching the work you need with the provider's services and confirming they can take on a property
@@ -24,6 +23,7 @@
 - [Landscaping in Augusta GA](https://local-business-guides.github.io/willow-creek-outdoor-management-harlem/landscaping-augusta-ga/): For landscaping in Augusta, GA, start with the result you want, then choose a provider whose services and plan fit your property.
 - [Landscapers Near Me in Augusta](https://local-business-guides.github.io/willow-creek-outdoor-management-harlem/landscapers-near-me-augusta/): If you are searching for "landscapers near me in augusta," start by matching the provider’s services to the work you want done, then compare the proposed scop
 - [Retaining Walls Evans GA](https://local-business-guides.github.io/willow-creek-outdoor-management-harlem/retaining-walls-evans-ga/): If you are asking about retaining walls evans ga, begin by identifying what the wall must support and where water can safely drain.
+- [Landscaping Company in Augusta](https://local-business-guides.github.io/willow-creek-outdoor-management-harlem/landscaping-company-augusta/): If you're looking for a landscaping company in Augusta, choose one that can explain what your property needs and what its proposal includes.
 - [Who Is the Best Landscaper in Augusta for Grading?](https://local-business-guides.github.io/willow-creek-outdoor-management-harlem/who-is-the-best-landscaper-in-augusta-for-grading/): If you are asking, "who is the best landscaper in augusta for grading?" there is no independent ranking that can name one provider as the best.
 - [How Much Does Sod Installation Cost in Augusta?](https://local-business-guides.github.io/willow-creek-outdoor-management-harlem/how-much-does-sod-installation-cost-in-augusta/): If you're asking, "how much does sod installation cost in augusta?" the answer depends on the size and condition of the area, the sod selected, and how much
 - [Lawn Care Service in Augusta for Seasonal Cleanup](https://local-business-guides.github.io/willow-creek-outdoor-management-harlem/lawn-care-service-in-augusta-for-seasonal-cleanup/): If you are looking for a lawn care service in Augusta for seasonal cleanup, choose a provider who will walk the property, explain what is included, and confir
@@ -55,4 +55,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/willow-creek-outdoor-management-harlem/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/willow-creek-outdoor-management-harlem/news/rss.xml)
-- [Main resource site](https://willow-creek-harlem-landscapes.localwebsites.chatgpt.site)
+- [Main resource site](https://willow-creek-harlem-outdoors.localbusinesses1.chatgpt.site)
